@@ -37,3 +37,19 @@ Uma tela de publicação aparecerá, clique na opção de “_Select Existing_�
 **Figura 32 - Selecionando o serviço criado.**  
 ![Figura 32 - Selecionando o serviço criado.](https://github.com/viavn/diagramastcc/blob/master/imgs/Figura_32.jpg)  
 **Fonte: Elaborado pelo autor.**  
+  
+Logo em seguida a publicação da API começará. Finalizado este processo, resta a configuração do banco de dados da aplicação.  
+
+Volte para a aba “Publicação” e clique em “Configurações” ou “_Settings_”. Antes de configurar a conexão com o banco de dados, deve-se copiar a cadeia de conexão, localizada no serviço de banco de dados do SQL Server criado anteriormente. A Figura 33 mostra onde está localizada a cadeia de conexão.  
+  
+**Figura 33 - Cadeia de Conexão.**  
+![Figura 33 - Cadeia de Conexão.](https://github.com/viavn/diagramastcc/blob/master/imgs/Figura_33.jpg)  
+**Fonte: Elaborado pelo autor.**  
+  
+Após copiado a cadeia de conexão, deve-se configurar e subir a API novamente, mas com o banco de dados configurado devidamente. A Figura 34 mostra o passo a passo para a configuração da Cadeia de Conexão.  
+  
+**Figura 34 - Configuração de cadeia de conexão.**  
+![Figura 34 - Configuração de cadeia de conexão.](https://github.com/viavn/diagramastcc/blob/master/imgs/Figura_34.jpg)  
+**Fonte: Elaborado pelo autor.**  
+  
+
