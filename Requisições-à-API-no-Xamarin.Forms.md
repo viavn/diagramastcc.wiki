@@ -6,6 +6,6 @@ FIGURA 35 AQUI!!!
   
 ### Mandando requisições a API.  
   
-As requisições que são mandadas para a API, são muito simples de serem efetuadas. A classe "AzureHorarioService", manda uma requisição de alteração do horário para a API, tendo o objetivo de agendar efetivamente o horário de um estabelecimento. A Figura 36 mostra a classe e os métodos utilizados. Lembrando que o valor da `Constants.AgendorApiUrl` é equivalente ao endereço da API, que é "http://societyagendorapi.azurewebsites.net/api/".  
+As requisições que são mandadas para a API, são muito simples de serem efetuadas. A classe "AzureHorarioService", recebe por parâmetros os valores do horário e o identificador do estabelecimento que será agendado, logo, serão encapsulados e serializados no formato JSON e por fim é executado um método assíncrono que mandará uma requisição de alteração do horário para a API, tendo o objetivo de agendar efetivamente o horário de um estabelecimento. A Figura 36 mostra a classe e os métodos utilizados. Lembrando que o valor da `Constants.AgendorApiUrl` é equivalente ao endereço da API, que é "http://societyagendorapi.azurewebsites.net/api/".  
   
 FIGURA 36 AQUI!!!
