@@ -8,4 +8,12 @@ FIGURA 35 AQUI!!!
   
 As requisições que são mandadas para a API, são muito simples de serem efetuadas. A classe "AzureHorarioService", recebe por parâmetros os valores do horário e o identificador do estabelecimento que será agendado, logo, serão encapsulados e serializados no formato JSON e por fim é executado um método assíncrono que mandará uma requisição de alteração do horário para a API, tendo o objetivo de agendar efetivamente o horário de um estabelecimento. A Figura 36 mostra a classe e os métodos utilizados. Lembrando que o valor da `Constants.AgendorApiUrl` é equivalente ao endereço da API, que é "http://societyagendorapi.azurewebsites.net/api/".  
   
-FIGURA 36 AQUI!!!
+FIGURA 36 AQUI!!!  
+  
+Já a classe "AzureEstabelecimentoService" possui dois métodos importantes, onde o `Task<List<Estabelecimento>> GetAllEstelecimentosAsync()` retornará todos os estabelecimentos cadastrados no banco de dados, mas sem os seus horários. A Figura 37 pode-se conferir este método.  
+  
+FIGURA 37 AQUI!!  
+  
+E já o método `Task<List<Horario>> GetHorariosForEstabelecimentoAsync(string estabelecimentoId)` tem o dever de mandar uma requisição para a API, solicitando que ela retorne os horários do estabelecimento de acordo com o seu identificador, que vem através do parâmetro. É mandado então para a API uma requisição HTTP GET, onde se houver algum horário, ela retornará para o aplicativo no formato JSON (objeto está serializado), onde será "deserializado" e armazenado em uma lista da entidade Horário e pronto para utilização. A Figura 38 mostra o método citado.  
+  
+FIGURA 38 AQUI!!  
