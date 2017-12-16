@@ -46,7 +46,7 @@ Volte para a aba “Publicação” e clique em “Configurações” ou “_Set
 ![Figura 33 - Cadeia de Conexão.](https://github.com/viavn/diagramastcc/blob/master/imgs/Figura_33.jpg)  
 **Fonte: Elaborado pelo autor.**  
   
-Após copiado a cadeia de conexão, deve-se configurar e subir a API novamente, mas com o banco de dados configurado devidamente. A Figura 34 mostra o passo a passo para a configuração da Cadeia de Conexão.  
+Após copiado a cadeia de conexão, deve-se configurar e publicar a API novamente, mas com o banco de dados configurado devidamente. A Figura 34 mostra o passo a passo para a configuração da Cadeia de Conexão.  
   
 **Figura 34 - Configuração de cadeia de conexão.**  
 ![Figura 34 - Configuração de cadeia de conexão.](https://github.com/viavn/diagramastcc/blob/master/imgs/Figura_34.jpg)  
