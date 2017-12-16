@@ -54,4 +54,4 @@ Após copiado a cadeia de conexão, deve-se configurar e publicar a API novament
   
 Finalizado o processo de publicação da API e do banco de dados para o Azure, o programador poderá agora, acessar os dados a partir das requisições HTTP que serão enviadas através da programação.  
   
-Clique aqui para ler o tópico de [Requisições à API no Xamarin.Forms](https://github.com/viavn/diagramastcc/wiki/Mandando-requisi%C3%A7%C3%B5es-no-Xamarin.Forms.).
+Clique aqui para ler o tópico de [Requisições à API no Xamarin.Forms](https://github.com/viavn/diagramastcc/wiki/Requisi%C3%A7%C3%B5es-%C3%A0-API-no-Xamarin.Forms).
