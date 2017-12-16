@@ -18,7 +18,7 @@ A Figura 29 ilustra como configurar este serviço para ser criado corretamente.
 
 Aguarde um momento para que o aplicativo seja implantado. Após implantado ele abrirá a tela de configurações, caso não aconteça isso, acesse o serviço que acabou de ser criado.  
 
-Antes de publicar a API, vamos criar e configurar o banco de dados. Lembrando que o nome do banco de dados deverá ser igual ao que já está criado pelo Entity FrameWork. Siga os números para a criação do banco de dados como mostra a Figura 30 e aguarde a sua implantação.  
+Antes de publicar a API, vamos criar e configurar o banco de dados. Lembrando que o nome do banco de dados deverá ser igual ao que já está criado pelo Entity Framework. Siga os números para a criação do banco de dados como mostra a Figura 30 e aguarde a sua implantação.  
   
 **Figura 30 - Criação do banco de dados.**  
 ![Figura 30 - Criação do banco de dados.](https://github.com/viavn/diagramastcc/blob/master/imgs/Figura_30.jpg)  
