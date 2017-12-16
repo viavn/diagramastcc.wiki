@@ -52,4 +52,4 @@ Após copiado a cadeia de conexão, deve-se configurar e publicar a API novament
 ![Figura 34 - Configuração de cadeia de conexão.](https://github.com/viavn/diagramastcc/blob/master/imgs/Figura_34.jpg)  
 **Fonte: Elaborado pelo autor.**  
   
-
+Finalizado o processo de publicação da API e do banco de dados para o Azure, o programador poderá agora, acessar os dados a partir das requisições HTTP que serão enviadas através da programação.
