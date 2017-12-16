@@ -25,3 +25,7 @@ E já o método `Task<List<Horario>> GetHorariosForEstabelecimentoAsync(string e
 **Figura 38 - Método GetHorariosForEstabelecimentoAsync.**  
 ![Figura 38 - Método GetHorariosForEstabelecimentoAsync.](https://github.com/viavn/diagramastcc/blob/master/imgs/Figura_38.jpg)  
 **Fonte: Elaborado pelo autor.**  
+  
+Estes são os meios por qual o projeto se comunica com a API. 
+ 
+Veja as referências utilizadas.
