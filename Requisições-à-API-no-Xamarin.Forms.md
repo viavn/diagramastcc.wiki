@@ -28,4 +28,4 @@ E já o método `Task<List<Horario>> GetHorariosForEstabelecimentoAsync(string e
   
 Estes são os meios por qual o projeto se comunica com a API. 
  
-Veja as referências utilizadas.
+Veja as [referências utilizadas](https://github.com/viavn/diagramastcc/wiki/Refer%C3%AAncias).
