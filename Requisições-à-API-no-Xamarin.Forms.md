@@ -16,8 +16,12 @@ As requisições que são mandadas para a API, são muito simples de serem efetu
   
 Já a classe "AzureEstabelecimentoService" possui dois métodos importantes, onde o `Task<List<Estabelecimento>> GetAllEstelecimentosAsync()` retornará todos os estabelecimentos cadastrados no banco de dados, mas sem os seus horários. A Figura 37 pode-se conferir este método.  
   
-FIGURA 37 AQUI!!  
+**Figura 37 - Método GetAllEstelecimentosAsync.**  
+![Figura 37 - Método GetAllEstelecimentosAsync.](https://github.com/viavn/diagramastcc/blob/master/imgs/Figura_37.jpg)  
+**Fonte: Elaborado pelo autor.**  
   
 E já o método `Task<List<Horario>> GetHorariosForEstabelecimentoAsync(string estabelecimentoId)` tem o dever de mandar uma requisição para a API, solicitando que ela retorne os horários do estabelecimento de acordo com o seu identificador, que vem através do parâmetro. É mandado então para a API uma requisição HTTP GET, onde se houver algum horário, ela retornará para o aplicativo no formato JSON (objeto está serializado), onde será "deserializado" e armazenado em uma lista da entidade Horário e pronto para utilização. A Figura 38 mostra o método citado.  
   
-FIGURA 38 AQUI!!  
+**Figura 38 - Método GetHorariosForEstabelecimentoAsync.**  
+![Figura 38 - Método GetHorariosForEstabelecimentoAsync.](https://github.com/viavn/diagramastcc/blob/master/imgs/Figura_38.jpg)  
+**Fonte: Elaborado pelo autor.**  
